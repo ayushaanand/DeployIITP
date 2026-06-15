@@ -1,0 +1,46 @@
+{
+  "iitPatna": [
+    { "course": "Solid State Physics", "level": "PG" },
+    { "course": "Electromagnetic Theory", "level": "UG" },
+    { "course": "Physics of Materials", "level": "PG" },
+    { "course": "Applied Physics Lab", "level": "UG" }
+  ],
+  "iitKharagpur": [
+    { "course": "Physics of Materials", "level": "PG" },
+    { "course": "Advanced Condensed Matter Physics", "level": "PG" }
+  ],
+  "awards": [
+    {
+      "title": "Best Paper Award",
+      "body": "International Conference on Advanced Materials (ICAM)",
+      "year": "2022"
+    },
+    {
+      "title": "Fellowship of the Indian National Academy of Engineering",
+      "body": "INAE",
+      "year": "2019"
+    },
+    {
+      "title": "DST-SERB Core Research Grant",
+      "body": "Department of Science & Technology, Govt. of India",
+      "year": "2018"
+    },
+    {
+      "title": "Excellence in Research Award",
+      "body": "IIT Patna",
+      "year": "2017"
+    },
+    {
+      "title": "Young Scientist Award",
+      "body": "Indian Physics Association",
+      "year": "2010"
+    }
+  ],
+  "memberships": [
+    "Indian Physics Association (IPA)",
+    "Materials Research Society of India (MRSI)",
+    "Electrochemical Society of India (ECSI)",
+    "Indian National Science Academy (INSA)",
+    "American Physical Society (APS)"
+  ]
+}

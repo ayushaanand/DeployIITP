@@ -1,0 +1,29 @@
+{
+  "name": "Prof. A. K. Thakur",
+  "designation": "Professor",
+  "department": "Department of Physics",
+  "institution": "IIT Patna",
+  "institutionFull": "Indian Institute of Technology Patna",
+  "contact": {
+    "email": "akt@iitp.ac.in",
+    "office": "Department of Physics, IIT Patna, Bihta, Bihar 801106",
+    "phone": ""
+  },
+  "metrics": {
+    "citations": 6100,
+    "hIndex": 41,
+    "publications": 220
+  },
+  "biography": "A. K. Thakur is a Professor of Physics at the Indian Institute of Technology Patna. His research expertise spans experimental condensed matter physics and applied physics, with focus on energy materials, solid-state ionics, and advanced device fabrication.",
+  "researchAreas": [
+    "Renewable Clean Energy",
+    "Solid State Ionic Devices",
+    "Storage Cells",
+    "Solar Photovoltaics",
+    "Dielectric & Ferroelectrics",
+    "Nanomaterials Fabrication",
+    "EMI Shielding",
+    "Battery Management Systems",
+    "EV Applications"
+  ]
+}

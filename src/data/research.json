@@ -1,0 +1,82 @@
+{
+  "students": [
+    {
+      "name": "Rahul Kumar Singh",
+      "topic": "Solid Polymer Electrolytes for Lithium-Ion Batteries",
+      "year": "2022",
+      "status": "Ongoing"
+    },
+    {
+      "name": "Priya Sharma",
+      "topic": "Perovskite-Based Solar Cell Fabrication and Characterization",
+      "year": "2021",
+      "status": "Ongoing"
+    },
+    {
+      "name": "Aditya Narayan Pandey",
+      "topic": "EMI Shielding Properties of Polymer Nanocomposites",
+      "year": "2019",
+      "status": "Completed"
+    },
+    {
+      "name": "Sonia Verma",
+      "topic": "Dielectric Properties of Ferroelectric Thin Films",
+      "year": "2018",
+      "status": "Completed"
+    },
+    {
+      "name": "Manish Gupta",
+      "topic": "BMS Design for Electric Vehicle Battery Packs",
+      "year": "2023",
+      "status": "Ongoing"
+    },
+    {
+      "name": "Neha Agarwal",
+      "topic": "ZnO Nanostructures for Photovoltaic Applications",
+      "year": "2020",
+      "status": "Completed"
+    }
+  ],
+  "equipment": [
+    {
+      "name": "X-Ray Diffractometer (XRD)",
+      "lab": "Material Synthesis Lab",
+      "status": "Operational"
+    },
+    {
+      "name": "Field Emission Scanning Electron Microscope (FESEM)",
+      "lab": "Nanomaterials Characterization Lab",
+      "status": "Operational"
+    },
+    {
+      "name": "Atomic Force Microscope (AFM)",
+      "lab": "Nanomaterials Characterization Lab",
+      "status": "Operational"
+    },
+    {
+      "name": "Impedance/Gain-Phase Analyser",
+      "lab": "Solid State Ionics Lab",
+      "status": "Operational"
+    },
+    {
+      "name": "Solar Simulator (AM 1.5G)",
+      "lab": "Photovoltaics Lab",
+      "status": "Operational"
+    },
+    {
+      "name": "High-Temperature Muffle Furnace",
+      "lab": "Material Synthesis Lab",
+      "status": "Operational"
+    },
+    {
+      "name": "Spin Coater",
+      "lab": "Thin Film Fabrication Lab",
+      "status": "Operational"
+    },
+    {
+      "name": "Potentiostat / Galvanostat",
+      "lab": "Electrochemistry Lab",
+      "status": "Operational"
+    }
+  ]
+}

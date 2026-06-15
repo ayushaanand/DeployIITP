@@ -1,0 +1,53 @@
+backend:
+  name: github
+  repo: Ayush/DeployIITP
+  branch: main
+
+media_folder: "public/images"
+public_folder: "/images"
+
+collections:
+  - name: "data"
+    label: "Site Data"
+    files:
+      - file: "src/data/profile.json"
+        label: "Profile Settings"
+        name: "profile"
+        fields:
+          - {label: "Name", name: "name", widget: "string"}
+          - {label: "Designation", name: "designation", widget: "string"}
+          - {label: "Department", name: "department", widget: "string"}
+          - label: "Contact"
+            name: "contact"
+            widget: "object"
+            fields:
+              - {label: "Email", name: "email", widget: "string"}
+              - {label: "Office", name: "office", widget: "string"}
+              - {label: "Phone", name: "phone", widget: "string"}
+          - label: "Metrics"
+            name: "metrics"
+            widget: "object"
+            fields:
+              - {label: "Citations", name: "citations", widget: "number"}
+              - {label: "H-Index", name: "hIndex", widget: "number"}
+              - {label: "Publications Count", name: "publications", widget: "number"}
+          - {label: "Biography", name: "biography", widget: "text"}
+
+      - file: "src/data/academics.json"
+        label: "Academics"
+        name: "academics"
+        fields:
+          - {label: "dummy", name: "dummy", widget: "hidden"}
+
+  - name: "publications"
+    label: "Publications"
+    folder: "src/data/publications"
+    create: true
+    fields:
+      - {label: "Is Featured", name: "isFeatured", widget: "boolean", default: false}
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Authors", name: "authors", widget: "string"}
+      - {label: "Journal/Venue", name: "journal", widget: "string"}
+      - {label: "Year", name: "year", widget: "string"}
+      - {label: "Citations", name: "citations", widget: "number"}
+      - {label: "Link", name: "href", widget: "string"}

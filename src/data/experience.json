@@ -1,0 +1,22 @@
+{
+  "timeline": [
+    {
+      "year": "2015 - Present",
+      "role": "Professor",
+      "institution": "Indian Institute of Technology (IIT) Patna",
+      "description": "Leading research in Solid State Ionic Devices, Material Synthesis, and Renewable Clean Energy technologies."
+    },
+    {
+      "year": "2008 - 2015",
+      "role": "Associate Professor",
+      "institution": "Indian Institute of Technology (IIT) Patna",
+      "description": "Instrumental in establishing the foundational Physics laboratory frameworks and academic curriculum."
+    },
+    {
+      "year": "Prior to 2008",
+      "role": "Researcher / Academician",
+      "institution": "Various Institutions",
+      "description": "Contributed to foundational research in condensed matter physics and material sciences."
+    }
+  ]
+}
