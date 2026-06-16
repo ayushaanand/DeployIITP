@@ -21,7 +21,7 @@ export function getPublications(): Publication[] {
 
   // Filter out invalid years permanently
   const validPublications = publications.filter(p => 
-    p.year !== "Unknown" && p.year !== "1968" && p.year !== "1970"
+    p.year !== "Unknown" && p.year !== "Unknown Year" && p.year !== "1968" && p.year !== "1970"
   );
 
   // Sort by citations by default

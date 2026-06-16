@@ -184,10 +184,35 @@ export const Academics = () => {
             {activeTab === 'memberships' && (
               <div>
                 <Text className="mb-6 text-brand/70">Professional affiliations and society memberships:</Text>
-                <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
                   {academicsData.memberships.map((m, idx) => (
-                    <div key={idx} className="flex flex-col justify-center rounded-xl border-y border-r border-l-4 border-brand/10 border-l-society bg-surface/80 p-5 shadow-sm">
-                      <p className="font-bold text-brand">{m}</p>
+                    <div key={idx} className="flex h-full flex-col items-center justify-center gap-4 rounded-xl border-y border-r border-l-4 border-brand/10 border-l-society bg-surface/80 p-5 text-center shadow-sm">
+                      {m.logo && (
+                        <div className="flex h-20 w-full items-center justify-center p-2">
+                          <img src={m.logo} alt={m.name} className="max-h-full max-w-full object-contain drop-shadow-sm" />
+                        </div>
+                      )}
+                      <div>
+                        <p className="text-sm font-bold leading-tight text-brand">{m.name}</p>
+                        {m.type && <p className="mt-2 text-xs font-bold uppercase tracking-widest text-society/80">{m.type}</p>}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                <Text className="mt-12 mb-6 text-brand/70">Journal Editorial Boards:</Text>
+                <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                  {academicsData.editorialBoards.map((eb, idx) => (
+                    <div key={idx} className="flex items-center gap-4 rounded-xl border border-brand/10 bg-surface/80 p-4 shadow-sm">
+                      {eb.logo && (
+                        <div className="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-md border border-brand/10 bg-white">
+                          <img src={eb.logo} alt={eb.journal} className="h-full w-full object-cover" />
+                        </div>
+                      )}
+                      <div>
+                        <p className="text-sm font-bold leading-tight text-brand">{eb.journal}</p>
+                        <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-action">{eb.role}</p>
+                      </div>
                     </div>
                   ))}
                 </div>
@@ -239,10 +264,17 @@ export const Academics = () => {
                   <div>
                     <h3 className="mb-4 text-lg font-bold tracking-tight text-brand">Industrial Consultancies</h3>
                     <div className="space-y-3">
-                      {academicsData.mentorship.consultancies.map((item, idx) => (
-                        <div key={idx} className="rounded-xl border border-brand/10 bg-surface/80 p-4 shadow-sm">
-                          <p className="mb-1 text-sm font-bold text-brand">{item.client}</p>
-                          <p className="text-xs text-brand/60">{item.title}</p>
+                      {academicsData.mentorship.consultancies.map((c, idx) => (
+                        <div key={idx} className="relative overflow-hidden flex items-start gap-4 rounded-lg border border-brand/10 bg-surface/80 p-4 shadow-sm">
+                          {c.logo && (
+                            <div className="pointer-events-none absolute -bottom-4 -right-4 opacity-10">
+                              <img src={c.logo} alt={c.client} className="size-24 object-contain grayscale" />
+                            </div>
+                          )}
+                          <div className="relative z-10 flex-1">
+                            <p className="mb-2 text-sm font-semibold text-brand">{c.client}</p>
+                            <p className="text-xs leading-relaxed text-brand/60">{c.title}</p>
+                          </div>
                         </div>
                       ))}
                     </div>
@@ -250,10 +282,17 @@ export const Academics = () => {
                   <div>
                     <h3 className="mb-4 text-lg font-bold tracking-tight text-brand">Industrial Visits</h3>
                     <div className="space-y-3">
-                      {academicsData.mentorship.visits.map((item, idx) => (
-                        <div key={idx} className="rounded-xl border border-brand/10 bg-surface/80 p-4 shadow-sm">
-                          <p className="mb-1 text-sm font-bold text-brand">{item.company}</p>
-                          <p className="text-xs text-brand/60">Collaborator: {item.collaborator}</p>
+                      {academicsData.mentorship.visits.map((v, idx) => (
+                        <div key={idx} className="relative overflow-hidden rounded-lg border border-brand/10 bg-surface/80 p-4 text-center shadow-sm">
+                          {v.logo && (
+                            <div className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-5">
+                              <img src={v.logo} alt={v.company} className="size-24 object-contain grayscale" />
+                            </div>
+                          )}
+                          <div className="relative z-10">
+                            <p className="mb-1 text-sm font-bold text-brand">{v.company}</p>
+                            <Badge variant="outline" className="mt-2 text-xs">{v.collaborator}</Badge>
+                          </div>
                         </div>
                       ))}
                     </div>

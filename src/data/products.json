@@ -1,0 +1,40 @@
+{
+  "verticals": [
+    {
+      "name": "Battery Management System",
+      "trl": "TRL-9",
+      "description": "Intelligent component of a LIB or LIB pack responsible for monitoring & controlling battery and battery pack parameters.",
+      "images": [
+        "https://aktenergy.in/wp-content/uploads/2022/07/Product_BMS_I-1024x791.png",
+        "https://aktenergy.in/wp-content/uploads/2022/07/Product_BMS_II-1024x791.png",
+        "https://aktenergy.in/wp-content/uploads/2022/07/Product_BMS_III-1024x791.png"
+      ],
+      "certifications": [
+        "https://aktenergy.in/wp-content/uploads/2022/07/Certifications_I.png"
+      ]
+    },
+    {
+      "name": "Lithium-ion Battery Integrated Inverter",
+      "trl": "TRL-9",
+      "description": "Integrated LIB inverter for various applications including PC, laptop, LED/LCD TV, CFLs, Refrigerator, Fan, Washing Machine, Tube Light, and many more.",
+      "images": [
+        "https://aktenergy.in/wp-content/uploads/2022/07/Product_Inverter-1024x791.png",
+        "https://aktenergy.in/wp-content/uploads/2022/07/Inverter_Graphic-1024x498.png"
+      ],
+      "certifications": [
+        "https://aktenergy.in/wp-content/uploads/2022/07/Certifications_II.png"
+      ]
+    },
+    {
+      "name": "New & Novel Battery Electrode Materials",
+      "trl": "TRL-6",
+      "description": "Novel cathode and anode materials for next-generation battery development.",
+      "images": [
+        "https://aktenergy.in/wp-content/uploads/2022/07/Product_Cathode_I.png",
+        "https://aktenergy.in/wp-content/uploads/2022/07/Product_Cathode_II.png",
+        "https://aktenergy.in/wp-content/uploads/2022/07/Product_Anode.png"
+      ],
+      "certifications": []
+    }
+  ]
+}

@@ -7,11 +7,15 @@ import { Badge } from '@/components/ui/Badge';
 import { getFeaturedPublications } from '@/utils/getPublications';
 import { siteConfig } from '@/config/site';
 
-export const PublicationsGrid = () => {
+interface Props {
+  archiveHref?: string;
+}
+
+export const PublicationsGrid = ({ archiveHref = "/publications" }: Props = {}) => {
   const publications = getFeaturedPublications(siteConfig.publications.maxFeaturedCount);
 
   return (
-    <Section id="publications" variant="alt" className="w-full">
+    <Section id="featured" variant="alt" className="w-full">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
         {/* Section header with gold underline bar */}
@@ -34,7 +38,6 @@ export const PublicationsGrid = () => {
             >
               <div className="relative overflow-hidden rounded-card border border-brand/10 bg-surface/80 p-6 shadow-card transition-all duration-300 group-hover:-translate-y-1 group-hover:border-action/40 group-hover:shadow-glow-action">
                 
-
                 {/* Title */}
                 <Heading as="h3" className="relative z-10 mb-3 text-lg leading-snug transition-colors group-hover:text-action">
                   {pub.title}
@@ -70,7 +73,7 @@ export const PublicationsGrid = () => {
         {/* View all link */}
         <div className="mt-10 text-center">
           <Link
-            href="/publications"
+            href={archiveHref}
             className="inline-flex min-h-touch items-center gap-1 text-sm font-medium text-action transition-colors hover:text-action/80 hover:underline"
           >
             Explore Full Archive

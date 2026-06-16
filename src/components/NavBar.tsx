@@ -8,11 +8,12 @@ import { usePathname } from 'next/navigation';
 import { siteConfig } from '@/config/site';
 import profileData from '@/data/profile.json';
 
-const navLinks = [
-  { name: 'Home', href: '/' },
-  { name: 'Publications', href: '/publications' },
-  { name: 'Academics', href: '/academics' },
-  { name: 'Research', href: '/research' },
+const NAV_LINKS = [
+  { label: 'Home', href: '/' },
+  { label: 'Academics & Industry', href: '/academics' },
+  { label: 'Research', href: '/research' },
+  { label: 'Products', href: '/products' },
+  { label: 'Publications', href: '/publications' },
 ];
 
 export const NavBar = () => {
@@ -41,15 +42,15 @@ export const NavBar = () => {
 
           {/* Desktop Nav */}
           <nav className="hidden items-center space-x-1 md:flex">
-            {navLinks.map((link) => {
+            {NAV_LINKS.map((link) => {
               const isActive = pathname === link.href;
               return (
                 <Link
-                  key={link.name}
+                  key={link.label}
                   href={link.href}
                   className={`flex min-h-touch items-center rounded-md px-3 text-sm font-medium transition-colors ${isActive ? 'text-action' : 'text-brand/60 hover:bg-brand/5 hover:text-brand'}`}
                 >
-                  {link.name}
+                  {link.label}
                   {isActive && (
                     <span className="ml-1 inline-block size-1 rounded-full bg-action" />
                   )}
@@ -95,17 +96,17 @@ export const NavBar = () => {
             className="overflow-hidden border-b border-brand/10 bg-surface backdrop-blur-lg md:hidden"
           >
             <div className="flex flex-col px-4 pb-8 pt-2">
-              {navLinks.map((link) => {
+              {NAV_LINKS.map((link) => {
                 const isActive = pathname === link.href;
                 return (
                   <Link
-                    key={link.name}
+                    key={link.label}
                     href={link.href}
                     onClick={closeMenu}
                     tabIndex={isOpen ? 0 : -1}
                     className={`border-b border-brand/5 py-5 text-xl font-semibold transition-colors ${isActive ? 'text-action' : 'text-brand hover:text-action'}`}
                   >
-                    {link.name}
+                    {link.label}
                   </Link>
                 );
               })}

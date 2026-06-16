@@ -45,11 +45,73 @@
     }
   ],
   "memberships": [
-    "Indian Physics Association (IPA)",
-    "Materials Research Society of India (MRSI)",
-    "Electrochemical Society of India (ECSI)",
-    "Indian National Science Academy (INSA)",
-    "American Physical Society (APS)"
+    {
+      "name": "Asian Society for Solid State Ionics (ASSSI)",
+      "type": "Life Member",
+      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/ASSSI_Logo.png"
+    },
+    {
+      "name": "Indian Solid State Ionics Society (ISSIS)",
+      "type": "Life Member",
+      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/ISSSI.webp"
+    },
+    {
+      "name": "Indian Physics Association (IPA)",
+      "type": "Member",
+      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/IPA.jpg"
+    },
+    {
+      "name": "Society for Advancement of Electrochemical Science & Technology (SAEST)",
+      "type": "Member",
+      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/SAEST.jpg"
+    },
+    {
+      "name": "Indian Science Congress Association (ISCA)",
+      "type": "Member",
+      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/isc108-PhotoRoom.png"
+    },
+    {
+      "name": "Materials Research Society of India (MRSI)",
+      "type": "Member",
+      "logo": ""
+    },
+    {
+      "name": "Electrochemical Society of India (ECSI)",
+      "type": "Member",
+      "logo": ""
+    },
+    {
+      "name": "Indian National Science Academy (INSA)",
+      "type": "Member",
+      "logo": ""
+    },
+    {
+      "name": "American Physical Society (APS)",
+      "type": "Member",
+      "logo": ""
+    }
+  ],
+  "editorialBoards": [
+    {
+      "journal": "Journal of Applied Sciences, Engineering and Technology",
+      "role": "Associate Editor",
+      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/JASET.jpg"
+    },
+    {
+      "journal": "Journal of Plastics & Polymer Technology",
+      "role": "Editorial Board Member",
+      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/PAPT.jpg"
+    },
+    {
+      "journal": "Journal of Research Updates in Polymer Science",
+      "role": "Editorial Board Member",
+      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/JRUPS.jpg"
+    },
+    {
+      "journal": "The Open Energy & Fuel Journal",
+      "role": "Editorial Board Member",
+      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/TOEFJ.webp"
+    }
   ],
   "mentorship": {
     "startupName": "Portable Power Technology Private Limited",
@@ -57,13 +119,13 @@
     "description": "Developed the 1st 'Made in India' Battery Management System (BMS) meeting DRDO military standards, and portable Lithium-Ion Battery (LIB) inverter variants.",
     "brochureUrl": "https://aktenergy.in/wp-content/uploads/2022/07/PPTPL-Brochure.pdf",
     "consultancies": [
-      { "client": "Future Hi-Tech Batteries Limited, Chandigarh", "title": "Technical collaboration Project for Evaluation of Lithium-ion Battery Materials for Product Development" },
-      { "client": "NEI Corporation (USA) / United Nanotech Products (Kolkata)", "title": "Performance Evaluation of Lithium-ion Battery Cathode" }
+      { "client": "Future Hi-Tech Batteries Limited, Chandigarh", "title": "Technical collaboration Project for Evaluation of Lithium-ion Battery Materials for Product Development", "logo": "https://aktenergy.in/wp-content/uploads/2022/07/FHTBL.png" },
+      { "client": "NEI Corporation (USA) / United Nanotech Products (Kolkata)", "title": "Performance Evaluation of Lithium-ion Battery Cathode", "logo": "https://aktenergy.in/wp-content/uploads/2022/07/NEI_UNTPL.png" }
     ],
     "visits": [
-      { "company": "Future Hi-Tech Batteries Limited, Chandigarh", "collaborator": "IIT Patna" },
-      { "company": "Himadri Group of Companies, Kolkata", "collaborator": "IIT Kharagpur" },
-      { "company": "Amara Raja Batteries Limited, Tirupati", "collaborator": "IIT Kharagpur" }
+      { "company": "Future Hi-Tech Batteries Limited, Chandigarh", "collaborator": "IIT Patna", "logo": "https://aktenergy.in/wp-content/uploads/2022/07/FHTBL.png" },
+      { "company": "Himadri Group of Companies, Kolkata", "collaborator": "IIT Kharagpur", "logo": "https://aktenergy.in/wp-content/uploads/2022/07/Himadri-PhotoRoom.png" },
+      { "company": "Amara Raja Batteries Limited, Tirupati", "collaborator": "IIT Kharagpur", "logo": "https://aktenergy.in/wp-content/uploads/2022/07/AMARA-RAJA.png" }
     ]
   }
 }

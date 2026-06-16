@@ -14,7 +14,7 @@ export default function PublicationsPage() {
 
   return (
     <main className="flex min-h-screen w-full flex-col items-center pt-16">
-      <PublicationsGrid />
+      <PublicationsGrid archiveHref="#archive" />
       <PublicationsArchive publications={allPublications} />
     </main>
   );

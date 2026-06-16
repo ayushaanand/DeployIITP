@@ -63,7 +63,7 @@ export const PublicationsArchive = ({ publications }: PublicationsArchiveProps) 
   );
 
   return (
-    <div className="mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <div id="archive" className="mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 lg:px-8 scroll-mt-24">
 
       <div className="mb-8">
         <Heading className="mb-2 text-3xl md:text-4xl">Publication Archive</Heading>

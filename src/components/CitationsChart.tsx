@@ -19,7 +19,7 @@ export const CitationsChart = ({ publications }: Props) => {
   const data = useMemo(() => {
     const grouped = publications.reduce((acc, pub) => {
       const year = pub.year;
-      if (year === "Unknown") return acc;
+      if (year === "Unknown" || year === "Unknown Year") return acc;
       if (!acc[year]) acc[year] = { year, citations: 0, publications: 0 };
       acc[year].citations += pub.citations;
       acc[year].publications += 1;
