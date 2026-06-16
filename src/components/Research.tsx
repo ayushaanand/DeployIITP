@@ -1,24 +1,14 @@
 import React from 'react';
-import { Zap, Sun, Layers, Battery, Cpu, Radio, Atom, FlaskConical, Car, CheckCircle2 } from 'lucide-react';
+import { Zap, Sun, Layers, Battery, Cpu, Radio, Atom, FlaskConical, Car, CheckCircle2, Wrench, AlertCircle, RefreshCw, LucideIcon } from 'lucide-react';
 import { Section } from '@/components/ui/Section';
 import { Heading, Text } from '@/components/ui/Typography';
 import { Card } from '@/components/ui/Card';
 import researchData from '@/data/research.json';
 import profileData from '@/data/profile.json';
 
-const areaIcons = [Zap, Sun, Battery, Cpu, Atom, Layers, Radio, FlaskConical, Car];
-
-const areaDescriptions = [
-  "Development of novel materials and devices for clean energy harvesting and storage.",
-  "Thin-film and bulk photovoltaic device fabrication and efficiency optimization.",
-  "Solid-state electrolytes, lithium-ion batteries, and supercapacitors.",
-  "Glass-ceramic and polymer composite solid electrolytes for ionic conduction.",
-  "BST, PZT and related ferroelectric thin films for memory and sensing applications.",
-  "Top-down and bottom-up synthesis of nanoparticles and nanocomposites.",
-  "Polymer composite shields for electromagnetic interference suppression.",
-  "Sol-gel, hydrothermal, and co-precipitation routes for functional oxides.",
-  "Battery Management Systems (BMS) design and safety for EV battery packs.",
-];
+const iconMap: Record<string, LucideIcon> = {
+  Zap, Sun, Battery, Cpu, Atom, Layers, Radio, FlaskConical, Car
+};
 
 export const Research = () => {
   return (
@@ -45,17 +35,17 @@ export const Research = () => {
               <div className="flex-1 border-t border-brand/10" />
             </div>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {profileData.researchAreas.map((area, idx) => {
-                const Icon = areaIcons[idx] ?? Atom;
+              {profileData.researchAreas.map((area) => {
+                const Icon = iconMap[area.icon as string] ?? Atom;
                 return (
-                  <Card key={area} className="flex flex-col gap-2 p-4">
+                  <Card key={area.title} className="flex flex-col gap-2 p-4">
                     <div className="flex items-center gap-3">
                       <div className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-action/15">
                         <Icon className="size-4 text-action" />
                       </div>
-                      <p className="text-sm font-bold leading-snug text-brand">{area}</p>
+                      <p className="text-sm font-bold leading-snug text-brand">{area.title}</p>
                     </div>
-                    <p className="text-xs leading-relaxed text-brand/55">{areaDescriptions[idx]}</p>
+                    <p className="text-xs leading-relaxed text-brand/55">{area.description}</p>
                   </Card>
                 );
               })}
@@ -69,18 +59,38 @@ export const Research = () => {
               <div className="flex-1 border-t border-brand/10" />
             </div>
             <div className="space-y-3">
-              {researchData.equipment.map((item, idx) => (
-                <div key={idx} className="flex items-center justify-between rounded-card border border-brand/10 bg-surface/80 px-5 py-4 shadow-card">
-                  <div>
-                    <p className="text-sm font-semibold text-brand">{item.name}</p>
-                    <p className="text-xs text-brand/50">{item.lab}</p>
+              {researchData.equipment.map((item, idx) => {
+                let statusColor = "text-green-500";
+                let statusBg = "text-green-600";
+                let StatusIcon = CheckCircle2;
+                
+                if (item.status === "Under Maintenance") {
+                  statusColor = "text-amber-500";
+                  statusBg = "text-amber-600";
+                  StatusIcon = Wrench;
+                } else if (item.status === "Calibration Required") {
+                  statusColor = "text-blue-500";
+                  statusBg = "text-blue-600";
+                  StatusIcon = AlertCircle;
+                } else if (item.status === "Upgrade in Progress") {
+                  statusColor = "text-purple-500";
+                  statusBg = "text-purple-600";
+                  StatusIcon = RefreshCw;
+                }
+
+                return (
+                  <div key={idx} className="flex items-center justify-between rounded-card border border-brand/10 bg-surface/80 px-5 py-4 shadow-card">
+                    <div>
+                      <p className="text-sm font-semibold text-brand">{item.name}</p>
+                      <p className="text-xs text-brand/50">{item.lab}</p>
+                    </div>
+                    <div className="flex shrink-0 items-center gap-1.5">
+                      <StatusIcon className={`size-3.5 ${statusColor}`} />
+                      <span className={`text-xs font-medium ${statusBg}`}>{item.status}</span>
+                    </div>
                   </div>
-                  <div className="flex shrink-0 items-center gap-1.5">
-                    <CheckCircle2 className="size-3.5 text-green-500" />
-                    <span className="text-xs font-medium text-green-600">{item.status}</span>
-                  </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
 
             {/* Funding note */}

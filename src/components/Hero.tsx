@@ -1,6 +1,7 @@
 "use client";
 
 import React from 'react';
+import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { motion } from 'framer-motion';
 import { ArrowRight, BookOpen, TrendingUp, FileText, Mail, Microscope } from 'lucide-react';
@@ -74,7 +75,7 @@ export const Hero = () => {
               {/* Research area pills */}
               <div className="mb-6 flex flex-wrap justify-center gap-2 lg:justify-start">
                 {profileData.researchAreas.map((area) => (
-                  <Badge key={area} variant="secondary">{area}</Badge>
+                  <Badge key={area.title} variant="secondary">{area.title}</Badge>
                 ))}
               </div>
 
@@ -107,23 +108,59 @@ export const Hero = () => {
               </div>
             </div>
 
-            {/* Right column — Floating stat cards */}
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-3 lg:grid-cols-1 lg:gap-4 xl:grid-cols-3">
-              {statCards.map((stat) => (
-                <motion.div
-                  key={stat.label}
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5 }}
-                  className={`flex flex-col items-center rounded-card border border-brand/10 bg-surface/80 p-6 text-center shadow-card ${stat.animClass}`}
-                >
-                  <stat.icon className="mb-3 size-6 text-action/70" />
-                  <span className="text-5xl font-black text-action">{stat.value}</span>
-                  <span className="mt-1 text-xs font-semibold uppercase tracking-widest text-brand/50">
-                    {stat.label}
-                  </span>
-                </motion.div>
-              ))}
+            {/* Right column — Avatar & Floating stat cards */}
+            <div className="flex flex-col items-center gap-8 lg:items-end xl:items-center">
+              
+              {/* Abstract Physics Avatar */}
+              <div className="relative flex size-56 items-center justify-center rounded-full bg-gradient-to-tr from-action to-action/20 p-0.5 shadow-2xl">
+                <div className="relative flex size-full items-center justify-center rounded-full bg-surface">
+                  {/* Spinning Orbital Rings */}
+                  <motion.svg
+                    viewBox="0 0 100 100"
+                    className="absolute inset-0 size-full text-action"
+                    animate={{ rotate: 360 }}
+                    transition={{ duration: 20, ease: "linear", repeat: Infinity }}
+                  >
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" strokeWidth="0.5" className="opacity-20" />
+                    <ellipse cx="50" cy="50" rx="45" ry="12" fill="none" stroke="currentColor" strokeWidth="1" className="opacity-40" transform="rotate(30 50 50)" />
+                    <ellipse cx="50" cy="50" rx="45" ry="12" fill="none" stroke="currentColor" strokeWidth="1" className="opacity-40" transform="rotate(90 50 50)" />
+                    <ellipse cx="50" cy="50" rx="45" ry="12" fill="none" stroke="currentColor" strokeWidth="1" className="opacity-40" transform="rotate(150 50 50)" />
+                    <circle cx="50" cy="5" r="2.5" fill="currentColor" />
+                    <circle cx="89" cy="72.5" r="2" fill="currentColor" />
+                    <circle cx="11" cy="72.5" r="1.5" fill="currentColor" />
+                  </motion.svg>
+                  
+                  {/* Profile Image */}
+                  <div className="relative z-10 flex size-44 items-center justify-center overflow-hidden rounded-full shadow-lg ring-4 ring-surface">
+                    <Image 
+                      src="/images/profile.jpg"
+                      alt={profileData.name}
+                      fill
+                      className="object-cover"
+                      priority
+                    />
+                  </div>
+                </div>
+              </div>
+
+              {/* Floating stat cards */}
+              <div className="grid w-full grid-cols-1 gap-5 sm:grid-cols-3 lg:grid-cols-1 lg:gap-4 xl:grid-cols-3">
+                {statCards.map((stat) => (
+                  <motion.div
+                    key={stat.label}
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5 }}
+                    className={`flex flex-col items-center rounded-card border border-brand/10 bg-surface/80 p-6 text-center shadow-card ${stat.animClass}`}
+                  >
+                    <stat.icon className="mb-3 size-6 text-action/70" />
+                    <span className="text-5xl font-black text-action">{stat.value}</span>
+                    <span className="mt-1 text-xs font-semibold uppercase tracking-widest text-brand/50">
+                      {stat.label}
+                    </span>
+                  </motion.div>
+                ))}
+              </div>
             </div>
 
           </div>

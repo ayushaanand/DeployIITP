@@ -1,4 +1,11 @@
 import { Academics } from '@/components/Academics';
+import { Metadata } from 'next';
+import { siteConfig } from '@/config/site';
+
+export const metadata: Metadata = {
+  title: `Academics | ${siteConfig.siteName}`,
+  description: "Courses taught, PhD students mentored, and academic awards.",
+};
 
 export default function AcademicsPage() {
   return (

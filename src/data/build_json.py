@@ -67,16 +67,12 @@ def parse_publications():
                 p['isFeatured'] = True
                 break
 
-    # Write each publication to its own lightweight file
-    pub_dir = os.path.join(OUT_DIR, "publications")
-    os.makedirs(pub_dir, exist_ok=True)
-    
-    for pub in publications:
-        filename = f"{pub['id']}.json"
-        with open(os.path.join(pub_dir, filename), 'w', encoding='utf-8') as f:
-            json.dump(pub, f, indent=2)
+    # Write the entire array to a single JSON file to eliminate FS overhead
+    pub_file = os.path.join(OUT_DIR, "publications.json")
+    with open(pub_file, 'w', encoding='utf-8') as f:
+        json.dump(publications, f, indent=2)
             
-    print(f"Parsed {len(publications)} publications. Wrote individual files to src/data/publications/.")
+    print(f"Parsed {len(publications)} publications. Wrote single consolidated file to src/data/publications.json.")
 
 def parse_profile():
     # Hardcoded profile structure to ensure clean JSON since the markdown is unstructured prose
@@ -130,6 +126,3 @@ def parse_research():
 
 if __name__ == "__main__":
     parse_publications()
-    parse_profile()
-    parse_academics()
-    parse_research()

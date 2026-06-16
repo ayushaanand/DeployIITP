@@ -75,20 +75,12 @@ export const Footer = () => {
                 Google Scholar
               </a>
               <a
-                href={siteConfig.links.researchgate}
+                href={siteConfig.links.orcid}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xs text-brand/40 transition-colors hover:text-brand/70"
               >
-                ResearchGate
-              </a>
-              <a
-                href={siteConfig.links.scopus}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs text-brand/40 transition-colors hover:text-brand/70"
-              >
-                Scopus
+                ORCID
               </a>
             </div>
           </div>

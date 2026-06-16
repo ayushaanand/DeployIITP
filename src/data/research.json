@@ -1,40 +1,52 @@
 {
   "students": [
     {
-      "name": "Rahul Kumar Singh",
-      "topic": "Solid Polymer Electrolytes for Lithium-Ion Batteries",
-      "year": "2022",
-      "status": "Ongoing"
-    },
-    {
-      "name": "Priya Sharma",
-      "topic": "Perovskite-Based Solar Cell Fabrication and Characterization",
+      "name": "Dr. Biswajit Mondal",
+      "topic": "Novel Transition Metal Oxide Electrodes for Sodium Ion Battery Applications",
       "year": "2021",
-      "status": "Ongoing"
-    },
-    {
-      "name": "Aditya Narayan Pandey",
-      "topic": "EMI Shielding Properties of Polymer Nanocomposites",
-      "year": "2019",
       "status": "Completed"
     },
     {
-      "name": "Sonia Verma",
-      "topic": "Dielectric Properties of Ferroelectric Thin Films",
+      "name": "Dr. Atma Rai",
+      "topic": "Effect of Transition Metal Substitution on Multiferroic Response of Lanthanum Ferrite",
+      "year": "2020",
+      "status": "Completed"
+    },
+    {
+      "name": "Dr. Avirup Das",
+      "topic": "Ion Conducting Polymer Blends for Device Applications",
       "year": "2018",
       "status": "Completed"
     },
     {
-      "name": "Manish Gupta",
-      "topic": "BMS Design for Electric Vehicle Battery Packs",
-      "year": "2023",
+      "name": "Dr. Shamik Chakrabarti",
+      "topic": "Lithium based Functional Oxides for Energy Storage Applications",
+      "year": "2017",
+      "status": "Completed"
+    },
+    {
+      "name": "Dr. Achchhe L. Sharma",
+      "topic": "Novel Nanostructured Ionically Conducting Polymers for Solid State Device Applications",
+      "year": "2015",
+      "status": "Completed"
+    },
+    {
+      "name": "Rebti Bhushan",
+      "topic": "Microwave graphitic nitrogen/boron ultradoping of graphene",
+      "year": "2020",
       "status": "Ongoing"
     },
     {
-      "name": "Neha Agarwal",
-      "topic": "ZnO Nanostructures for Photovoltaic Applications",
+      "name": "Mohammad Tasirul Islam",
+      "topic": "Two stage modelling of solar photovoltaic cells based on Sb2S3 absorber",
       "year": "2020",
-      "status": "Completed"
+      "status": "Ongoing"
+    },
+    {
+      "name": "Abhijeet Kumar",
+      "topic": "Battery Management System and cell balancing",
+      "year": "2021",
+      "status": "Ongoing"
     }
   ],
   "equipment": [
@@ -46,7 +58,7 @@
     {
       "name": "Field Emission Scanning Electron Microscope (FESEM)",
       "lab": "Nanomaterials Characterization Lab",
-      "status": "Operational"
+      "status": "Under Maintenance"
     },
     {
       "name": "Atomic Force Microscope (AFM)",
@@ -56,7 +68,7 @@
     {
       "name": "Impedance/Gain-Phase Analyser",
       "lab": "Solid State Ionics Lab",
-      "status": "Operational"
+      "status": "Calibration Required"
     },
     {
       "name": "Solar Simulator (AM 1.5G)",
@@ -71,7 +83,7 @@
     {
       "name": "Spin Coater",
       "lab": "Thin Film Fabrication Lab",
-      "status": "Operational"
+      "status": "Upgrade in Progress"
     },
     {
       "name": "Potentiostat / Galvanostat",

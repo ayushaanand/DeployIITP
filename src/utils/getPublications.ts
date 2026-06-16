@@ -13,15 +13,11 @@ export interface Publication {
 }
 
 export function getPublications(): Publication[] {
-  const dataDir = path.join(process.cwd(), 'src', 'data', 'publications');
-  if (!fs.existsSync(dataDir)) return [];
+  const dataPath = path.join(process.cwd(), 'src', 'data', 'publications.json');
+  if (!fs.existsSync(dataPath)) return [];
   
-  const files = fs.readdirSync(dataDir).filter(file => file.endsWith('.json'));
-  const publications: Publication[] = files.map(file => {
-    const filePath = path.join(dataDir, file);
-    const fileContents = fs.readFileSync(filePath, 'utf8');
-    return JSON.parse(fileContents) as Publication;
-  });
+  const fileContents = fs.readFileSync(dataPath, 'utf8');
+  const publications = JSON.parse(fileContents) as Publication[];
 
   // Sort by citations by default
   return publications.sort((a, b) => b.citations - a.citations);

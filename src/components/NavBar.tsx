@@ -73,6 +73,8 @@ export const NavBar = () => {
               onClick={() => setIsOpen(!isOpen)}
               className="flex min-h-touch min-w-touch items-center justify-center text-brand hover:text-action focus:outline-none"
               aria-label="Toggle menu"
+              aria-expanded={isOpen}
+              aria-controls="mobile-menu"
             >
               {isOpen ? <X className="size-5" /> : <Menu className="size-5" />}
             </button>
@@ -87,6 +89,9 @@ export const NavBar = () => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
+            id="mobile-menu"
+            role="navigation"
+            aria-label="Mobile Navigation"
             className="overflow-hidden border-b border-brand/10 bg-surface backdrop-blur-lg md:hidden"
           >
             <div className="flex flex-col px-4 pb-8 pt-2">
@@ -97,6 +102,7 @@ export const NavBar = () => {
                     key={link.name}
                     href={link.href}
                     onClick={closeMenu}
+                    tabIndex={isOpen ? 0 : -1}
                     className={`border-b border-brand/5 py-5 text-xl font-semibold transition-colors ${isActive ? 'text-action' : 'text-brand hover:text-action'}`}
                   >
                     {link.name}
@@ -105,6 +111,7 @@ export const NavBar = () => {
               })}
               <a
                 href={`mailto:${profileData.contact.email}`}
+                tabIndex={isOpen ? 0 : -1}
                 className="mt-4 flex items-center gap-2 text-sm text-brand/50"
               >
                 <Mail className="size-4" />

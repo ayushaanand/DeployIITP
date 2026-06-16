@@ -16,14 +16,45 @@
   },
   "biography": "A. K. Thakur is a Professor of Physics at the Indian Institute of Technology Patna. His research expertise spans experimental condensed matter physics and applied physics, with focus on energy materials, solid-state ionics, and advanced device fabrication.",
   "researchAreas": [
-    "Renewable Clean Energy",
-    "Solid State Ionic Devices",
-    "Storage Cells",
-    "Solar Photovoltaics",
-    "Dielectric & Ferroelectrics",
-    "Nanomaterials Fabrication",
-    "EMI Shielding",
-    "Battery Management Systems",
-    "EV Applications"
+    {
+      "title": "Renewable Clean Energy",
+      "description": "Development of novel materials and devices for clean energy harvesting and storage.",
+      "icon": "Zap"
+    },
+    {
+      "title": "Solid State Ionic Devices",
+      "description": "Solid-state electrolytes, lithium-ion batteries, and supercapacitors.",
+      "icon": "Battery"
+    },
+    {
+      "title": "Solar Photovoltaics",
+      "description": "Thin-film and bulk photovoltaic device fabrication and efficiency optimization.",
+      "icon": "Sun"
+    },
+    {
+      "title": "Dielectric & Ferroelectrics",
+      "description": "BST, PZT and related ferroelectric thin films for memory and sensing applications.",
+      "icon": "Cpu"
+    },
+    {
+      "title": "Nanomaterials Fabrication",
+      "description": "Top-down and bottom-up synthesis of nanoparticles and nanocomposites.",
+      "icon": "Atom"
+    },
+    {
+      "title": "EMI Shielding",
+      "description": "Polymer composite shields for electromagnetic interference suppression.",
+      "icon": "Radio"
+    },
+    {
+      "title": "Functional Oxides",
+      "description": "Sol-gel, hydrothermal, and co-precipitation routes for functional oxides.",
+      "icon": "FlaskConical"
+    },
+    {
+      "title": "Battery Management Systems",
+      "description": "Battery Management Systems (BMS) design and safety for EV battery packs.",
+      "icon": "Car"
+    }
   ]
 }

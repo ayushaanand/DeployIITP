@@ -10,13 +10,14 @@ import { Badge } from '@/components/ui/Badge';
 import academicsData from '@/data/academics.json';
 import researchData from '@/data/research.json';
 
-type Tab = 'courses' | 'students' | 'awards' | 'memberships';
+type Tab = 'courses' | 'students' | 'awards' | 'memberships' | 'mentorship';
 
 const TABS: { id: Tab; label: string }[] = [
   { id: 'courses', label: 'Courses Taught' },
   { id: 'students', label: 'PhD Students' },
   { id: 'awards', label: 'Awards & Honours' },
   { id: 'memberships', label: 'Memberships' },
+  { id: 'mentorship', label: 'Startup & Mentorship' },
 ];
 
 export const Academics = () => {
@@ -30,25 +31,34 @@ export const Academics = () => {
           <Heading className="mb-3 text-3xl md:text-4xl">Academics & Mentorship</Heading>
           <div className="mx-auto mb-4 h-1 w-12 rounded-full bg-action" />
           <Text className="mx-auto max-w-2xl">
-            Shaping the next generation of researchers through rigorous coursework and dedicated mentorship.
+            Course structures, current doctoral candidates, and recognized achievements in the field of condensed matter physics.
           </Text>
         </div>
 
         {/* Tab bar */}
-        <div className="mb-8 flex gap-1 overflow-x-auto border-b border-brand/10 pb-0">
-          {TABS.map((tab) => (
-            <button
-              key={tab.id}
-              onClick={() => setActiveTab(tab.id)}
-              className={`-mb-px min-h-touch shrink-0 border-b-2 px-5 text-sm font-medium transition-colors ${
-                activeTab === tab.id
-                  ? 'border-action text-action'
-                  : 'border-transparent text-brand/55 hover:text-brand'
-              }`}
-            >
-              {tab.label}
-            </button>
-          ))}
+        {/* Animated Tab Bar */}
+        <div className="mb-8 flex gap-1 overflow-x-auto rounded-xl border border-brand/10 bg-surface/80 p-1 shadow-sm">
+          {TABS.map((tab) => {
+            const isActive = activeTab === tab.id;
+            return (
+              <button
+                key={tab.id}
+                onClick={() => setActiveTab(tab.id)}
+                className={`relative min-h-10 flex-1 whitespace-nowrap rounded-lg px-4 text-sm font-semibold transition-colors focus:outline-none ${
+                  isActive ? 'text-brand' : 'text-brand/50 hover:bg-brand/5 hover:text-brand/80'
+                }`}
+              >
+                {isActive && (
+                  <motion.div
+                    layoutId="academics-tab"
+                    className="absolute inset-0 rounded-lg bg-surface shadow-sm ring-1 ring-brand/5"
+                    transition={{ type: "spring", stiffness: 400, damping: 30 }}
+                  />
+                )}
+                <span className="relative z-10">{tab.label}</span>
+              </button>
+            );
+          })}
         </div>
 
         {/* Tab content */}
@@ -70,20 +80,20 @@ export const Academics = () => {
                     <Badge variant="brand">IIT Patna</Badge>
                     <div className="flex-1 border-t border-brand/10" />
                   </div>
-                  <div className="border-brand/8 overflow-hidden rounded-card border bg-surface/80">
+                  <div className="overflow-hidden rounded-xl border border-brand/10 bg-surface/80 shadow-sm">
                     <table className="w-full text-sm">
                       <thead>
-                        <tr className="border-brand/8 bg-brand/3 border-b text-left">
-                          <th className="px-5 py-3 font-semibold text-brand/70">Course</th>
-                          <th className="px-5 py-3 font-semibold text-brand/70">Level</th>
+                        <tr className="bg-brand/3 border-b border-brand/10 text-left">
+                          <th className="px-5 py-3.5 font-bold tracking-tight text-brand/80">Course Title</th>
+                          <th className="px-5 py-3.5 font-bold tracking-tight text-brand/80">Program Level</th>
                         </tr>
                       </thead>
                       <tbody>
                         {academicsData.iitPatna.map((course, idx) => (
-                          <tr key={idx} className="even:bg-brand/2 border-b border-brand/5 transition-colors last:border-0 hover:bg-brand/5">
-                            <td className="px-5 py-4 font-medium text-brand">{course.course}</td>
+                          <tr key={idx} className="border-b border-brand/5 transition-colors last:border-0 hover:bg-action/5">
+                            <td className="px-5 py-4 font-semibold text-brand">{course.course}</td>
                             <td className="px-5 py-4">
-                              <Badge variant="secondary">{course.level}</Badge>
+                              <Badge variant="outline">{course.level}</Badge>
                             </td>
                           </tr>
                         ))}
@@ -98,20 +108,20 @@ export const Academics = () => {
                     <Badge variant="brand">IIT Kharagpur</Badge>
                     <div className="flex-1 border-t border-brand/10" />
                   </div>
-                  <div className="border-brand/8 overflow-hidden rounded-card border bg-surface/80">
+                  <div className="overflow-hidden rounded-xl border border-brand/10 bg-surface/80 shadow-sm">
                     <table className="w-full text-sm">
                       <thead>
-                        <tr className="border-brand/8 bg-brand/3 border-b text-left">
-                          <th className="px-5 py-3 font-semibold text-brand/70">Course</th>
-                          <th className="px-5 py-3 font-semibold text-brand/70">Level</th>
+                        <tr className="bg-brand/3 border-b border-brand/10 text-left">
+                          <th className="px-5 py-3.5 font-bold tracking-tight text-brand/80">Course Title</th>
+                          <th className="px-5 py-3.5 font-bold tracking-tight text-brand/80">Program Level</th>
                         </tr>
                       </thead>
                       <tbody>
                         {academicsData.iitKharagpur.map((course, idx) => (
-                          <tr key={idx} className="even:bg-brand/2 border-b border-brand/5 transition-colors last:border-0 hover:bg-brand/5">
-                            <td className="px-5 py-4 font-medium text-brand">{course.course}</td>
+                          <tr key={idx} className="border-b border-brand/5 transition-colors last:border-0 hover:bg-action/5">
+                            <td className="px-5 py-4 font-semibold text-brand">{course.course}</td>
                             <td className="px-5 py-4">
-                              <Badge variant="secondary">{course.level}</Badge>
+                              <Badge variant="outline">{course.level}</Badge>
                             </td>
                           </tr>
                         ))}
@@ -144,7 +154,7 @@ export const Academics = () => {
             {activeTab === 'awards' && (
               <div className="space-y-4">
                 {academicsData.awards.map((award, idx) => (
-                  <div key={idx} className="border-brand/8 flex items-start gap-4 rounded-card border bg-surface/80 p-5 shadow-card">
+                  <div key={idx} className="flex items-start gap-4 rounded-xl border border-brand/10 bg-surface/80 p-5 shadow-sm transition-shadow hover:shadow-md">
                     <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-action/15">
                       <Trophy className="size-5 text-action" />
                     </div>
@@ -166,6 +176,62 @@ export const Academics = () => {
                   {academicsData.memberships.map((m, idx) => (
                     <Badge key={idx} variant="brand" className="px-4 py-1.5 text-sm">{m}</Badge>
                   ))}
+                </div>
+              </div>
+            )}
+
+            {/* MENTORSHIP TAB */}
+            {activeTab === 'mentorship' && academicsData.mentorship && (
+              <div className="space-y-8">
+                {/* Startup Card */}
+                <div>
+                  <div className="mb-4 flex items-center gap-3">
+                    <h3 className="text-xl font-bold tracking-tight text-brand">Incubated Startup</h3>
+                    <div className="flex-1 border-t border-brand/10" />
+                  </div>
+                  <Card className="p-6">
+                    <div className="mb-4 flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
+                      <div>
+                        <h4 className="text-lg font-bold text-action">{academicsData.mentorship.startupName}</h4>
+                        <p className="text-sm font-medium text-brand/60">{academicsData.mentorship.incubation}</p>
+                      </div>
+                      <a 
+                        href={academicsData.mentorship.brochureUrl} 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="rounded-lg bg-brand/5 px-4 py-2 text-sm font-semibold text-brand transition-colors hover:bg-brand/10"
+                      >
+                        View Brochure
+                      </a>
+                    </div>
+                    <p className="text-sm leading-relaxed text-brand/80">{academicsData.mentorship.description}</p>
+                  </Card>
+                </div>
+
+                {/* Consultancies & Visits Grid */}
+                <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+                  <div>
+                    <h3 className="mb-4 text-lg font-bold tracking-tight text-brand">Industrial Consultancies</h3>
+                    <div className="space-y-3">
+                      {academicsData.mentorship.consultancies.map((item, idx) => (
+                        <div key={idx} className="rounded-xl border border-brand/10 bg-surface/80 p-4 shadow-sm">
+                          <p className="mb-1 text-sm font-bold text-brand">{item.client}</p>
+                          <p className="text-xs text-brand/60">{item.title}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                  <div>
+                    <h3 className="mb-4 text-lg font-bold tracking-tight text-brand">Industrial Visits</h3>
+                    <div className="space-y-3">
+                      {academicsData.mentorship.visits.map((item, idx) => (
+                        <div key={idx} className="rounded-xl border border-brand/10 bg-surface/80 p-4 shadow-sm">
+                          <p className="mb-1 text-sm font-bold text-brand">{item.company}</p>
+                          <p className="text-xs text-brand/60">Collaborator: {item.collaborator}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
                 </div>
               </div>
             )}
