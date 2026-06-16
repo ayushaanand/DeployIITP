@@ -4,7 +4,7 @@ export const siteConfig = {
   publications: {
     maxFeaturedCount: 6,
     enablePagination: true,
-    itemsPerPage: 20
+    itemsPerPage: 10
   },
   links: {
     scholar: "https://scholar.google.com/citations?user=Y7kh458AAAAJ&hl=en",

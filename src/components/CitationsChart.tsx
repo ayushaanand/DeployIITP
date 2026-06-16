@@ -57,17 +57,18 @@ export const CitationsChart = ({ publications }: Props) => {
               dx={-10}
             />
             <Tooltip 
-              cursor={{ fill: 'var(--color-brand)', opacity: 0.05 }}
+              isAnimationActive={false}
+              cursor={{ fill: 'hsl(var(--color-brand))', opacity: 0.05 }}
               contentStyle={{ 
-                backgroundColor: 'var(--color-surface)', 
+                backgroundColor: 'hsl(var(--color-surface))', 
                 borderRadius: '8px', 
-                border: '1px solid rgba(var(--color-brand), 0.1)',
+                border: '1px solid hsl(var(--color-brand) / 0.1)',
                 boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)'
               }}
-              labelStyle={{ color: 'var(--color-brand)', fontWeight: 'bold', marginBottom: '4px' }}
-              itemStyle={{ color: 'var(--color-action)', fontWeight: '600' }}
+              labelStyle={{ color: 'hsl(var(--color-brand))', fontWeight: 'bold', marginBottom: '4px' }}
+              itemStyle={{ color: 'hsl(var(--color-brand))', fontWeight: '600' }}
             />
-            <Bar dataKey="citations" name="Citations" fill="var(--color-action)" radius={[4, 4, 0, 0]} maxBarSize={40} />
+            <Bar dataKey="citations" name="Citations" fill="hsl(var(--color-brand))" radius={[4, 4, 0, 0]} maxBarSize={40} />
           </BarChart>
         </ResponsiveContainer>
       </div>

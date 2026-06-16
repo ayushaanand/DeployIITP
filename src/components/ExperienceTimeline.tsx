@@ -1,7 +1,8 @@
 "use client";
 
-import React from 'react';
-import { motion, Variants } from 'framer-motion';
+import React, { useState } from 'react';
+import { motion, Variants, AnimatePresence } from 'framer-motion';
+import { ChevronDown } from 'lucide-react';
 import { Section } from '@/components/ui/Section';
 import { Heading, Text } from '@/components/ui/Typography';
 import { Card } from '@/components/ui/Card';
@@ -22,6 +23,12 @@ const itemVariants: Variants = {
 };
 
 export const ExperienceTimeline = () => {
+  const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
+
+  const toggleExpand = (idx: number) => {
+    setExpandedIndex(expandedIndex === idx ? null : idx);
+  };
+
   return (
     <Section className="w-full" variant="alt">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -43,28 +50,73 @@ export const ExperienceTimeline = () => {
           {/* Gradient connector line */}
           <div className="absolute inset-y-0 left-5 w-0.5 bg-gradient-to-b from-action/50 via-brand/20 to-transparent" />
 
-          {experienceData.timeline.map((item, idx) => (
-            <motion.div
-              key={idx}
-              variants={itemVariants}
-              className="relative mb-8 flex gap-8 pl-14"
-            >
-              {/* Hollow ring dot */}
-              <div className="absolute left-5 top-2 size-4 -translate-x-1/2 rounded-full bg-surface ring-2 ring-action ring-offset-2 ring-offset-surface" />
+          {experienceData.timeline.map((item, idx) => {
+            const isExpanded = expandedIndex === idx;
+            return (
+              <motion.div
+                key={idx}
+                variants={itemVariants}
+                className="relative mb-8 flex gap-8 pl-14"
+              >
+                {/* Hollow ring dot */}
+                <div className="absolute left-5 top-2 size-4 -translate-x-1/2 rounded-full bg-surface ring-2 ring-action ring-offset-2 ring-offset-surface" />
 
-              {/* Card content */}
-              <Card className="flex-1 p-5">
-                <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
-                  <div>
-                    <Heading as="h3" className="text-lg">{item.role}</Heading>
-                    <p className="text-sm font-medium text-brand/60">{item.institution}</p>
+                {/* Card content */}
+                <Card 
+                  className={`flex-1 cursor-pointer overflow-hidden p-5 transition-shadow hover:shadow-card-hover ${isExpanded ? 'ring-2 ring-action/20' : ''}`}
+                  onClick={() => toggleExpand(idx)}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      toggleExpand(idx);
+                    }
+                  }}
+                >
+                  <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
+                    <div>
+                      <Heading as="h3" className="text-lg">{item.role}</Heading>
+                      <p className="text-sm font-medium text-brand/60">{item.institution}</p>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <Badge variant="action">{item.year}</Badge>
+                      {item.highlights && (
+                        <motion.div animate={{ rotate: isExpanded ? 180 : 0 }}>
+                          <ChevronDown className="size-5 text-brand/40" />
+                        </motion.div>
+                      )}
+                    </div>
                   </div>
-                  <Badge variant="action">{item.year}</Badge>
-                </div>
-                <Text className="text-sm">{item.description}</Text>
-              </Card>
-            </motion.div>
-          ))}
+                  <Text className="text-sm">{item.description}</Text>
+
+                  {/* Expandable Highlights */}
+                  {item.highlights && (
+                    <AnimatePresence>
+                      {isExpanded && (
+                        <motion.div
+                          initial={{ height: 0, opacity: 0 }}
+                          animate={{ height: "auto", opacity: 1 }}
+                          exit={{ height: 0, opacity: 0 }}
+                          transition={{ duration: 0.3, ease: "easeInOut" }}
+                        >
+                          <div className="mt-4 border-t border-brand/10 pt-4">
+                            <ul className="space-y-2 pl-4 text-sm text-brand/70">
+                              {item.highlights.map((highlight, hIdx) => (
+                                <li key={hIdx} className="relative before:absolute before:-left-4 before:top-2 before:size-1.5 before:rounded-full before:bg-action/50">
+                                  {highlight}
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  )}
+                </Card>
+              </motion.div>
+            );
+          })}
         </motion.div>
       </div>
     </Section>

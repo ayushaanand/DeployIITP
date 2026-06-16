@@ -4,37 +4,61 @@
       "year": "2022 - Present",
       "role": "Professor",
       "institution": "Indian Institute of Technology Patna",
-      "description": "Leading research in experimental condensed matter physics, energy storage technology (REST), and battery management systems."
+      "description": "Leading research at the Renewable Energy Storage Technology (REST) Lab at IIT Patna. Established testing stations for Sodium-ion battery cells and EV Battery Management Systems (BMS).",
+      "highlights": [
+        "Head of REST Lab and advanced battery fabrication unit.",
+        "Incubated PPTPL, developing DRDO-standard Battery Management Systems.",
+        "Guiding 3+ active PhD candidates in functional energy oxides."
+      ]
     },
     {
       "year": "2011 - 2022",
       "role": "Associate Professor",
       "institution": "Indian Institute of Technology Patna",
-      "description": "Established state-of-the-art research laboratories and guided multiple PhD candidates in physics."
+      "description": "Established initial battery testing and electrochemical characterization facilities. Guided 5 PhD candidates to completion in functional energy oxides.",
+      "highlights": [
+        "Secured DST-SERB Core Research Grant (2018).",
+        "Graduated 5 PhD scholars specializing in Lithium/Sodium ion batteries.",
+        "Elected Fellow of the Indian National Academy of Engineering (INAE)."
+      ]
     },
     {
       "year": "2010 - 2011",
       "role": "Assistant Professor",
       "institution": "Indian Institute of Technology Patna",
-      "description": "Developed physics curricula and established initial academic laboratories."
+      "description": "Developed physics curricula and established initial academic laboratories.",
+      "highlights": [
+        "Received Young Scientist Award from the Indian Physics Association."
+      ]
     },
     {
       "year": "2005 - 2010",
       "role": "Assistant Professor",
       "institution": "Indian Institute of Technology Kharagpur",
-      "description": "Taught undergraduate and postgraduate students, conducting advanced research in nanomaterials."
+      "description": "Taught undergraduate and postgraduate students, conducting advanced research in nanomaterials.",
+      "highlights": [
+        "Taught advanced courses in Condensed Matter Physics.",
+        "Authored highly-cited publications on dielectric and ferroelectrics."
+      ]
     },
     {
       "year": "2004 - 2005",
       "role": "Senior Scientific Officer",
       "institution": "Indian Institute of Technology Kharagpur",
-      "description": "Managed characterization laboratories and collaborative research projects."
+      "description": "Managed characterization laboratories and collaborative research projects.",
+      "highlights": [
+        "Supervised the installation of high-end XRD and FESEM equipment."
+      ]
     },
     {
       "year": "2001 - 2002",
       "role": "Manager, Research & Development",
       "institution": "Twenty First Century Battery Limited, Mohali",
-      "description": "Headed R&D unit at the first lithium-ion battery manufacturing company in India."
+      "description": "Headed R&D for polymer battery assembly, manufacturing the first batch of prototype lithium-ion cells in India.",
+      "highlights": [
+        "Led India's first domestic prototype manufacturing line for Lithium-Ion cells.",
+        "Established QA/QC protocols for electrode slurry coating."
+      ]
     }
   ]
 }

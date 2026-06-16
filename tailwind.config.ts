@@ -17,6 +17,9 @@ const config: Config = {
         surface: "hsl(var(--color-surface))",
         action: "hsl(var(--color-action))",
         accent: "hsl(var(--color-accent))",
+        prestige: "hsl(var(--color-prestige))",
+        venture: "hsl(var(--color-venture))",
+        society: "hsl(var(--color-society))",
       },
       fontFamily: {
         sans: ["Inter", "system-ui", "sans-serif"],

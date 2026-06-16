@@ -17,8 +17,8 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     const baseStyles = "inline-flex items-center justify-center gap-2 font-medium tracking-wide rounded-lg transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-action/50 disabled:opacity-50 disabled:pointer-events-none";
 
     const variants = {
-      primary: "bg-brand text-surface shadow-sm hover:bg-brand/90 hover:shadow-card active:scale-[0.98]",
-      outline: "border border-brand/40 text-brand hover:border-brand hover:bg-brand/5 active:scale-[0.98]",
+      primary: "bg-brand text-surface shadow-sm hover:bg-brand/90 hover:shadow-glow-action active:scale-[0.98]",
+      outline: "border border-brand/40 text-brand hover:border-brand hover:bg-brand/5 hover:shadow-glow-action active:scale-[0.98]",
       ghost:   "text-brand hover:bg-brand/8 active:scale-[0.98]",
     };
 

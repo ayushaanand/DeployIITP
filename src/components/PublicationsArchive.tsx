@@ -68,7 +68,16 @@ export const PublicationsArchive = ({ publications }: PublicationsArchiveProps) 
       <div className="mb-8">
         <Heading className="mb-2 text-3xl md:text-4xl">Publication Archive</Heading>
         <div className="mb-1 h-1 w-12 rounded-full bg-action" />
-        <Text className="mb-6 max-w-2xl">
+      </div>
+
+      {/* Chart comes first */}
+      <div className="mb-8">
+        <CitationsChart publications={publications} />
+      </div>
+
+      {/* Search Header and Controls */}
+      <div className="mb-8">
+        <Text className="mb-6 max-w-2xl text-lg font-medium">
           Search the complete database of {publications.length} publications by title, author, journal, or year.
         </Text>
 
@@ -115,10 +124,6 @@ export const PublicationsArchive = ({ publications }: PublicationsArchiveProps) 
             </button>
           </div>
         </div>
-      </div>
-      
-      <div className="mb-8">
-        <CitationsChart publications={publications} />
       </div>
 
       {/* List */}

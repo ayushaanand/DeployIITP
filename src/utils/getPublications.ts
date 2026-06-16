@@ -19,8 +19,13 @@ export function getPublications(): Publication[] {
   const fileContents = fs.readFileSync(dataPath, 'utf8');
   const publications = JSON.parse(fileContents) as Publication[];
 
+  // Filter out invalid years permanently
+  const validPublications = publications.filter(p => 
+    p.year !== "Unknown" && p.year !== "1968" && p.year !== "1970"
+  );
+
   // Sort by citations by default
-  return publications.sort((a, b) => b.citations - a.citations);
+  return validPublications.sort((a, b) => b.citations - a.citations);
 }
 
 export function getFeaturedPublications(limit?: number): Publication[] {

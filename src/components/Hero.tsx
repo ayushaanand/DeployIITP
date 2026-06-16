@@ -111,24 +111,19 @@ export const Hero = () => {
             {/* Right column — Avatar & Floating stat cards */}
             <div className="flex flex-col items-center gap-8 lg:items-end xl:items-center">
               
-              {/* Abstract Physics Avatar */}
-              <div className="relative flex size-56 items-center justify-center rounded-full bg-gradient-to-tr from-action to-action/20 p-0.5 shadow-2xl">
-                <div className="relative flex size-full items-center justify-center rounded-full bg-surface">
-                  {/* Spinning Orbital Rings */}
-                  <motion.svg
-                    viewBox="0 0 100 100"
-                    className="absolute inset-0 size-full text-action"
-                    animate={{ rotate: 360 }}
-                    transition={{ duration: 20, ease: "linear", repeat: Infinity }}
-                  >
-                    <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" strokeWidth="0.5" className="opacity-20" />
-                    <ellipse cx="50" cy="50" rx="45" ry="12" fill="none" stroke="currentColor" strokeWidth="1" className="opacity-40" transform="rotate(30 50 50)" />
-                    <ellipse cx="50" cy="50" rx="45" ry="12" fill="none" stroke="currentColor" strokeWidth="1" className="opacity-40" transform="rotate(90 50 50)" />
-                    <ellipse cx="50" cy="50" rx="45" ry="12" fill="none" stroke="currentColor" strokeWidth="1" className="opacity-40" transform="rotate(150 50 50)" />
-                    <circle cx="50" cy="5" r="2.5" fill="currentColor" />
-                    <circle cx="89" cy="72.5" r="2" fill="currentColor" />
-                    <circle cx="11" cy="72.5" r="1.5" fill="currentColor" />
-                  </motion.svg>
+              {/* Avatar Container */}
+              <div className="relative flex size-56 items-center justify-center rounded-full bg-gradient-to-tr from-action to-action/20 p-0.5 shadow-glow-action">
+                <div className="relative flex size-full items-center justify-center overflow-hidden rounded-full bg-surface">
+                  
+                  {/* Physics Matrix Background */}
+                  <svg className="absolute inset-0 size-full text-action/30" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <pattern id="matrix" width="16" height="16" patternUnits="userSpaceOnUse">
+                        <path d="M 16 0 L 0 0 0 16" fill="none" stroke="currentColor" strokeWidth="0.5" />
+                      </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#matrix)" />
+                  </svg>
                   
                   {/* Profile Image */}
                   <div className="relative z-10 flex size-44 items-center justify-center overflow-hidden rounded-full shadow-lg ring-4 ring-surface">

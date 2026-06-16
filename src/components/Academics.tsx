@@ -37,7 +37,7 @@ export const Academics = () => {
 
         {/* Tab bar */}
         {/* Animated Tab Bar */}
-        <div className="mb-8 flex gap-1 overflow-x-auto rounded-xl border border-brand/10 bg-surface/80 p-1 shadow-sm">
+        <div className="mb-8 flex gap-1 overflow-x-auto scrollbar-hide rounded-xl border border-brand/10 bg-surface/80 p-1 shadow-sm">
           {TABS.map((tab) => {
             const isActive = activeTab === tab.id;
             return (
@@ -90,7 +90,7 @@ export const Academics = () => {
                       </thead>
                       <tbody>
                         {academicsData.iitPatna.map((course, idx) => (
-                          <tr key={idx} className="border-b border-brand/5 transition-colors last:border-0 hover:bg-action/5">
+                          <tr key={idx} className="border-b border-brand/5 last:border-0">
                             <td className="px-5 py-4 font-semibold text-brand">{course.course}</td>
                             <td className="px-5 py-4">
                               <Badge variant="outline">{course.level}</Badge>
@@ -118,7 +118,7 @@ export const Academics = () => {
                       </thead>
                       <tbody>
                         {academicsData.iitKharagpur.map((course, idx) => (
-                          <tr key={idx} className="border-b border-brand/5 transition-colors last:border-0 hover:bg-action/5">
+                          <tr key={idx} className="border-b border-brand/5 last:border-0">
                             <td className="px-5 py-4 font-semibold text-brand">{course.course}</td>
                             <td className="px-5 py-4">
                               <Badge variant="outline">{course.level}</Badge>
@@ -154,27 +154,41 @@ export const Academics = () => {
             {activeTab === 'awards' && (
               <div className="space-y-4">
                 {academicsData.awards.map((award, idx) => (
-                  <div key={idx} className="flex items-start gap-4 rounded-xl border border-brand/10 bg-surface/80 p-5 shadow-sm transition-shadow hover:shadow-md">
-                    <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-action/15">
-                      <Trophy className="size-5 text-action" />
+                  <div key={idx} className="flex items-start gap-4 rounded-xl border border-brand/10 bg-surface/80 p-5 shadow-sm">
+                    <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-prestige/10">
+                      <Trophy className="size-5 text-prestige" />
                     </div>
                     <div className="flex-1">
                       <p className="font-bold text-brand">{award.title}</p>
                       <p className="text-sm text-brand/60">{award.body}</p>
                     </div>
-                    <Badge variant="action">{award.year}</Badge>
+                    <Badge variant="outline" className="border-prestige/30 text-prestige">{award.year}</Badge>
                   </div>
                 ))}
+                
+                {/* Awards Photo Gallery */}
+                <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
+                  <div className="relative h-56 w-full overflow-hidden rounded-xl border-2 border-prestige/20 shadow-sm">
+                    <img src="/images/gallery/Academic activities at IITP.jpeg" alt="Academic activities at IITP" className="h-full w-full object-cover" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-prestige/20 to-transparent" />
+                  </div>
+                  <div className="relative h-56 w-full overflow-hidden rounded-xl border-2 border-prestige/20 shadow-sm">
+                    <img src="/images/gallery/Academic activities at IITP 2.jpeg" alt="Academic activities at IITP" className="h-full w-full object-cover" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-prestige/20 to-transparent" />
+                  </div>
+                </div>
               </div>
             )}
 
             {/* MEMBERSHIPS TAB */}
             {activeTab === 'memberships' && (
               <div>
-                <Text className="mb-6">Professional affiliations and society memberships:</Text>
-                <div className="flex flex-wrap gap-3">
+                <Text className="mb-6 text-brand/70">Professional affiliations and society memberships:</Text>
+                <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
                   {academicsData.memberships.map((m, idx) => (
-                    <Badge key={idx} variant="brand" className="px-4 py-1.5 text-sm">{m}</Badge>
+                    <div key={idx} className="flex flex-col justify-center rounded-xl border-y border-r border-l-4 border-brand/10 border-l-society bg-surface/80 p-5 shadow-sm">
+                      <p className="font-bold text-brand">{m}</p>
+                    </div>
                   ))}
                 </div>
               </div>
@@ -189,23 +203,35 @@ export const Academics = () => {
                     <h3 className="text-xl font-bold tracking-tight text-brand">Incubated Startup</h3>
                     <div className="flex-1 border-t border-brand/10" />
                   </div>
-                  <Card className="p-6">
-                    <div className="mb-4 flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
-                      <div>
-                        <h4 className="text-lg font-bold text-action">{academicsData.mentorship.startupName}</h4>
-                        <p className="text-sm font-medium text-brand/60">{academicsData.mentorship.incubation}</p>
-                      </div>
-                      <a 
-                        href={academicsData.mentorship.brochureUrl} 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="rounded-lg bg-brand/5 px-4 py-2 text-sm font-semibold text-brand transition-colors hover:bg-brand/10"
-                      >
-                        View Brochure
-                      </a>
+                  
+                  <div className="relative overflow-hidden rounded-xl bg-brand text-surface shadow-md">
+                    {/* Background Image with Dark Overlay */}
+                    <div className="absolute inset-0">
+                      <img src="/images/gallery/PPTPL Team.png" alt="PPTPL Team" className="h-full w-full object-cover" />
+                      {/* Gradient from left (dark for text readability) to right (transparent for photo visibility) */}
+                      <div className="absolute inset-0 bg-brand mix-blend-multiply opacity-40" />
+                      <div className="absolute inset-0 bg-gradient-to-r from-brand via-brand/80 to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-venture/60 via-transparent to-transparent" />
                     </div>
-                    <p className="text-sm leading-relaxed text-brand/80">{academicsData.mentorship.description}</p>
-                  </Card>
+                    
+                    <div className="relative z-10 p-6 md:p-8">
+                      <div className="mb-6 flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
+                        <div>
+                          <h4 className="text-2xl font-bold text-white">{academicsData.mentorship.startupName}</h4>
+                          <p className="font-medium text-venture opacity-90 brightness-150">{academicsData.mentorship.incubation}</p>
+                        </div>
+                        <a 
+                          href={academicsData.mentorship.brochureUrl} 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className="rounded-lg bg-white px-5 py-2.5 text-sm font-bold text-brand shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
+                        >
+                          View Brochure
+                        </a>
+                      </div>
+                      <p className="max-w-2xl text-base leading-relaxed text-surface opacity-80">{academicsData.mentorship.description}</p>
+                    </div>
+                  </div>
                 </div>
 
                 {/* Consultancies & Visits Grid */}
