@@ -16,11 +16,9 @@ export const Research = () => {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
         <div className="mb-12 text-center">
-          <p className="mb-2 text-xs font-medium uppercase tracking-widest2 text-brand/40">
-            Physics Research Lab · {profileData.institution}
-          </p>
-          <Heading className="mb-3 text-3xl md:text-4xl">Research Areas & Facilities</Heading>
-          <div className="mx-auto mb-4 h-1 w-12 rounded-full bg-action" />
+          <span className="label-eyebrow">RESEARCH AREAS</span>
+          <Heading className="mb-6 text-3xl md:text-4xl">Research Areas & Facilities</Heading>
+          <div className="gold-rule mx-auto mb-8 w-1/2 max-w-xs" />
           <Text className="mx-auto max-w-2xl">
             Experimental condensed matter physics spanning energy materials, solid-state ionics, and nanoscale device fabrication.
           </Text>
@@ -38,7 +36,7 @@ export const Research = () => {
               {profileData.researchAreas.map((area) => {
                 const Icon = iconMap[area.icon as string] ?? Atom;
                 return (
-                  <Card key={area.title} className="flex flex-col gap-2 p-4">
+                  <Card key={area.title} className="flex flex-col gap-2 p-4 shadow-card transition-all duration-300 hover:shadow-card-hover hover:border-action/40">
                     <div className="flex items-center gap-3">
                       <div className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-action/15">
                         <Icon className="size-4 text-action" />

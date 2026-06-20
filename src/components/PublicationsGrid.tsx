@@ -20,8 +20,9 @@ export const PublicationsGrid = ({ archiveHref = "/publications" }: Props = {}) 
 
         {/* Section header with gold underline bar */}
         <div className="mb-12 text-center">
-          <Heading className="mb-3 text-3xl md:text-4xl">Featured Research</Heading>
-          <div className="mx-auto mb-4 h-1 w-12 rounded-full bg-action" />
+          <span className="label-eyebrow">RESEARCH HIGHLIGHTS</span>
+          <Heading className="mb-6 text-3xl md:text-4xl">Featured Research</Heading>
+          <div className="gold-rule mx-auto mb-8 w-1/2 max-w-xs" />
           <Text className="mx-auto max-w-2xl">
             Highlighting the most impactful publications, ranked by global citations.
           </Text>
@@ -36,7 +37,7 @@ export const PublicationsGrid = ({ archiveHref = "/publications" }: Props = {}) 
               rel="noopener noreferrer"
               className="group mb-5 block break-inside-avoid outline-none"
             >
-              <div className="relative overflow-hidden rounded-card border border-brand/10 bg-surface/80 p-6 shadow-card transition-all duration-300 group-hover:-translate-y-1 group-hover:border-action/40 group-hover:shadow-glow-action">
+              <div className="relative overflow-hidden rounded-card border border-brand/10 bg-surface p-6 shadow-card transition-all duration-300 hover:shadow-card-hover hover:border-action/40">
                 
                 {/* Title */}
                 <Heading as="h3" className="relative z-10 mb-3 text-lg leading-snug transition-colors group-hover:text-action">

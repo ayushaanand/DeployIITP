@@ -33,8 +33,9 @@ export const ExperienceTimeline = () => {
     <Section className="w-full" variant="alt">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-12 text-center">
-          <Heading className="mb-3 text-3xl md:text-4xl">Professional Experience</Heading>
-          <div className="mx-auto mb-4 h-1 w-12 rounded-full bg-action" />
+          <span className="label-eyebrow">CAREER TRAJECTORY</span>
+          <Heading className="mb-6 text-3xl md:text-4xl">Professional Experience</Heading>
+          <div className="gold-rule mx-auto mb-8 w-1/2 max-w-xs" />
           <Text className="mx-auto max-w-2xl">
             A track record of academic excellence and institutional leadership at premier Indian institutions.
           </Text>

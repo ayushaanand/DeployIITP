@@ -27,9 +27,10 @@ export const Academics = () => {
     <Section id="academics" variant="alt" className="w-full">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-        <div className="mb-8 text-center">
-          <Heading className="mb-3 text-3xl md:text-4xl">Academics & Mentorship</Heading>
-          <div className="mx-auto mb-4 h-1 w-12 rounded-full bg-action" />
+        <div className="mb-12 text-center">
+          <span className="label-eyebrow">DEPARTMENT OF PHYSICS</span>
+          <Heading className="mb-6 text-3xl md:text-4xl">Academics & Mentorship</Heading>
+          <div className="gold-rule mx-auto mb-8 w-1/2 max-w-xs" />
           <Text className="mx-auto max-w-2xl">
             Course structures, current doctoral candidates, and recognized achievements in the field of condensed matter physics.
           </Text>
@@ -136,7 +137,7 @@ export const Academics = () => {
             {activeTab === 'students' && (
               <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
                 {researchData.students.map((student, idx) => (
-                  <Card key={idx} className="flex flex-col gap-2 p-5">
+                  <Card key={idx} className="flex flex-col gap-2 p-5 shadow-card transition-all duration-300 hover:shadow-card-hover hover:border-action/40">
                     <div className="flex items-start justify-between gap-2">
                       <p className="font-bold leading-snug text-brand">{student.name}</p>
                       <Badge variant={student.status === 'Ongoing' ? 'action' : 'secondary'}>
@@ -154,7 +155,7 @@ export const Academics = () => {
             {activeTab === 'awards' && (
               <div className="space-y-4">
                 {academicsData.awards.map((award, idx) => (
-                  <div key={idx} className="flex items-start gap-4 rounded-xl border border-brand/10 bg-surface/80 p-5 shadow-sm">
+                  <div key={idx} className="flex items-start gap-4 rounded-xl border border-brand/10 bg-surface/80 p-5 shadow-card transition-all duration-300 hover:shadow-card-hover hover:border-action/40">
                     <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-prestige/10">
                       <Trophy className="size-5 text-prestige" />
                     </div>
@@ -186,7 +187,7 @@ export const Academics = () => {
                 <Text className="mb-6 text-brand/70">Professional affiliations and society memberships:</Text>
                 <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
                   {academicsData.memberships.map((m, idx) => (
-                    <div key={idx} className="flex h-full flex-col items-center justify-center gap-4 rounded-xl border-y border-r border-l-4 border-brand/10 border-l-society bg-surface/80 p-5 text-center shadow-sm">
+                    <div key={idx} className="flex h-full flex-col items-center justify-center gap-4 rounded-xl border-y border-r border-l-4 border-brand/10 border-l-society bg-surface/80 p-5 text-center shadow-card transition-all duration-300 hover:shadow-card-hover hover:border-action/40">
                       {m.logo && (
                         <div className="flex h-20 w-full items-center justify-center p-2">
                           <img src={m.logo} alt={m.name} className="max-h-full max-w-full object-contain drop-shadow-sm" />
@@ -203,7 +204,7 @@ export const Academics = () => {
                 <Text className="mt-12 mb-6 text-brand/70">Journal Editorial Boards:</Text>
                 <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
                   {academicsData.editorialBoards.map((eb, idx) => (
-                    <div key={idx} className="flex items-center gap-4 rounded-xl border border-brand/10 bg-surface/80 p-4 shadow-sm">
+                    <div key={idx} className="flex items-center gap-4 rounded-xl border border-brand/10 bg-surface/80 p-4 shadow-card transition-all duration-300 hover:shadow-card-hover hover:border-action/40">
                       {eb.logo && (
                         <div className="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-md border border-brand/10 bg-white">
                           <img src={eb.logo} alt={eb.journal} className="h-full w-full object-cover" />

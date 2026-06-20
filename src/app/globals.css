@@ -4,26 +4,37 @@
 
 @layer base {
   :root {
-    --color-brand: 220 55% 22%;     /* Deep Institutional Navy */
-    --color-surface: 210 30% 98%;   /* Warm off-white — eliminates clinical blank page */
-    --color-action: 42 95% 48%;     /* Amber-Gold — Physics/Energy */
-    --color-accent: 210 90% 55%;    /* Sky Blue accent */
+    /* Background: Warm White / Alabaster (#FCFBF9) */
+    --color-background: 40 20% 98%;
+    
+    /* Surface: Pure White Cards (#FFFFFF) */
+    --color-surface: 0 0% 100%;
+    
+    /* Brand: Deep Navy Text for high contrast (#112240) */
+    --color-brand: 218 58% 16%;
+    
+    /* Action / Gold: Warm Amber/Gold Accent (#C9A84C) */
+    --color-action: 42 50% 54%;
+    
+    /* Accent / Teal: Deep Electric Teal (#008B9E) */
+    --color-accent: 187 100% 31%;
     
     /* Semantic Accents */
-    --color-prestige: 160 60% 30%;   /* Emerald/Teal — awards, fellowships */
-    --color-venture:  258 55% 38%;   /* Deep violet — startup/industry */
-    --color-society:  345 60% 38%;   /* Crimson/Rose — memberships */
+    --color-prestige: 42 50% 54%; /* Gold */
+    --color-venture:  187 100% 31%; /* Teal */
+    --color-society:  42 50% 54%; /* Gold */
   }
 
   .dark {
-    --color-brand: 215 30% 88%;
-    --color-surface: 222 30% 10%;
-    --color-action: 42 90% 52%;
-    --color-accent: 210 80% 60%;
+    --color-background: 216 60% 10%;
+    --color-surface: 218 58% 16%;
+    --color-brand: 210 33% 93%;
+    --color-action: 40 61% 58%;
+    --color-accent: 190 100% 42%;
     
-    --color-prestige: 160 50% 60%;
-    --color-venture:  258 60% 70%;
-    --color-society:  345 70% 65%;
+    --color-prestige: 40 61% 58%;
+    --color-venture:  190 100% 42%;
+    --color-society:  40 61% 58%;
   }
 
   html {
@@ -31,8 +42,15 @@
   }
 
   body {
-    @apply bg-surface text-brand antialiased;
+    @apply bg-background text-brand antialiased;
     font-feature-settings: "cv02", "cv03", "cv11";
+    
+    /* Subtle dot-grid texture - increased opacity for light mode visibility */
+    background-image: radial-gradient(
+      rgba(201, 168, 76, 0.35) 1px,
+      transparent 1px
+    );
+    background-size: 28px 28px;
   }
 
   ::selection {
@@ -49,9 +67,9 @@
   .hero-bg {
     background: linear-gradient(
       150deg,
-      hsl(215 100% 97%) 0%,
-      hsl(210 60% 95%) 50%,
-      hsl(220 40% 98%) 100%
+      hsl(var(--color-background)) 0%,
+      hsl(var(--color-background) / 0.9) 50%,
+      hsl(var(--color-action) / 0.05) 100%
     );
   }
 
@@ -59,8 +77,24 @@
   .section-alt-bg {
     background: linear-gradient(
       180deg,
-      hsl(210 30% 97%) 0%,
-      hsl(210 20% 98%) 100%
+      hsl(var(--color-background)) 0%,
+      hsl(var(--color-surface)) 100%
+    );
+  }
+
+  /* Premium Design Elements from v0.dev */
+  .label-eyebrow {
+    @apply font-mono text-xs uppercase tracking-widest2 text-action font-bold mb-2 block;
+  }
+
+  .gold-rule {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(
+      to right,
+      transparent,
+      hsl(var(--color-action) / 0.4),
+      transparent
     );
   }
 

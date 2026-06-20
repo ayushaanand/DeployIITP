@@ -10,6 +10,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        background: "hsl(var(--color-background))",
         brand: {
           DEFAULT: "hsl(var(--color-brand))",
           muted: "hsl(var(--color-brand) / 0.06)",
@@ -37,7 +38,7 @@ const config: Config = {
       },
       boxShadow: {
         card: "0 1px 4px 0 rgb(0 0 0 / 0.05), 0 1px 2px -1px rgb(0 0 0 / 0.04)",
-        "card-hover": "0 6px 20px 0 rgb(0 0 0 / 0.09), 0 2px 6px -2px rgb(0 0 0 / 0.07)",
+        "card-hover": "0 8px 24px -4px rgb(201 168 76 / 0.15), 0 2px 6px -2px rgb(0 0 0 / 0.04)",
         "glow-action": "0 0 24px -4px hsl(var(--color-action) / 0.4)",
       },
       keyframes: {

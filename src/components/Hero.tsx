@@ -146,10 +146,10 @@ export const Hero = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5 }}
-                    className={`flex flex-col items-center rounded-card border border-brand/10 bg-surface/80 p-6 text-center shadow-card ${stat.animClass}`}
+                    className={`flex flex-col items-center rounded-card border border-brand/10 bg-surface p-6 text-center shadow-card transition-shadow duration-300 hover:shadow-card-hover ${stat.animClass}`}
                   >
                     <stat.icon className="mb-3 size-6 text-action/70" />
-                    <span className="text-5xl font-black text-action">{stat.value}</span>
+                    <span className="text-5xl font-mono font-black text-action">{stat.value}</span>
                     <span className="mt-1 text-xs font-semibold uppercase tracking-widest text-brand/50">
                       {stat.label}
                     </span>

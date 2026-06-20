@@ -15,11 +15,13 @@ export default function ProductsPage() {
     <>
       <Section className="bg-surface pb-12 pt-24 border-b border-brand/5">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
-          <Heading as="h1" className="mb-4 text-4xl lg:text-5xl">
+          <span className="label-eyebrow">TRL-9 COMMERCIAL READY</span>
+          <Heading as="h1" className="mb-6 text-4xl lg:text-5xl">
             Products & Technology
           </Heading>
-          <Text className="mx-auto max-w-2xl text-lg text-brand/70">
-            Translating cutting-edge lab research into TRL-9 commercial energy solutions.
+          <div className="gold-rule mx-auto mb-8 w-1/2 max-w-xs" />
+          <Text className="mx-auto max-w-2xl text-lg">
+            Translating cutting-edge lab research into commercial energy solutions.
           </Text>
         </div>
       </Section>
