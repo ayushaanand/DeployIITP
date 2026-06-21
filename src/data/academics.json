@@ -1,21 +1,63 @@
 {
   "iitPatna": [
-    { "course": "PH403: Photovoltaics & Fuel Cell Technology", "level": "UG" },
-    { "course": "PH502: Nanomaterials for Photovoltaics", "level": "PG" },
-    { "course": "PH402: Solid State Devices", "level": "UG" },
-    { "course": "NT512: Nanoscale Devices", "level": "PG" },
-    { "course": "NT502: Analytical Techniques", "level": "PG" },
-    { "course": "PH515: MEMS & NEMS", "level": "PG" },
-    { "course": "PH708: Physics of Materials", "level": "PG" }
+    {
+      "course": "PH403: Photovoltaics & Fuel Cell Technology",
+      "level": "UG"
+    },
+    {
+      "course": "PH502: Nanomaterials for Photovoltaics",
+      "level": "PG"
+    },
+    {
+      "course": "PH402: Solid State Devices",
+      "level": "UG"
+    },
+    {
+      "course": "NT512: Nanoscale Devices",
+      "level": "PG"
+    },
+    {
+      "course": "NT502: Analytical Techniques",
+      "level": "PG"
+    },
+    {
+      "course": "PH515: MEMS & NEMS",
+      "level": "PG"
+    },
+    {
+      "course": "PH708: Physics of Materials",
+      "level": "PG"
+    }
   ],
   "iitKharagpur": [
-    { "course": "PH60011: Physics of Materials", "level": "PG" },
-    { "course": "PH60012: Science & Technology of Nanomaterials", "level": "PG" },
-    { "course": "PH60013: Analytical Techniques", "level": "PG" },
-    { "course": "PH60014: Solid State Devices", "level": "PG" },
-    { "course": "PH60023: Soft Condensed Matter Physics", "level": "PG" },
-    { "course": "PH21004: Thermal Physics", "level": "UG" },
-    { "course": "PH23009: Thermodynamics & Kinetic Theory", "level": "UG" }
+    {
+      "course": "PH60011: Physics of Materials",
+      "level": "PG"
+    },
+    {
+      "course": "PH60012: Science & Technology of Nanomaterials",
+      "level": "PG"
+    },
+    {
+      "course": "PH60013: Analytical Techniques",
+      "level": "PG"
+    },
+    {
+      "course": "PH60014: Solid State Devices",
+      "level": "PG"
+    },
+    {
+      "course": "PH60023: Soft Condensed Matter Physics",
+      "level": "PG"
+    },
+    {
+      "course": "PH21004: Thermal Physics",
+      "level": "UG"
+    },
+    {
+      "course": "PH23009: Thermodynamics & Kinetic Theory",
+      "level": "UG"
+    }
   ],
   "awards": [
     {
@@ -48,27 +90,27 @@
     {
       "name": "Asian Society for Solid State Ionics (ASSSI)",
       "type": "Life Member",
-      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/ASSSI_Logo.png"
+      "logo": "/images/logos/ASSSI_Logo.png"
     },
     {
       "name": "Indian Solid State Ionics Society (ISSIS)",
       "type": "Life Member",
-      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/ISSSI.webp"
+      "logo": "/images/logos/ISSSI.webp"
     },
     {
       "name": "Indian Physics Association (IPA)",
       "type": "Member",
-      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/IPA.jpg"
+      "logo": "/images/logos/IPA.jpg"
     },
     {
       "name": "Society for Advancement of Electrochemical Science & Technology (SAEST)",
       "type": "Member",
-      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/SAEST.jpg"
+      "logo": "/images/logos/SAEST.jpg"
     },
     {
       "name": "Indian Science Congress Association (ISCA)",
       "type": "Member",
-      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/isc108-PhotoRoom.png"
+      "logo": "/images/logos/isc108-PhotoRoom.png"
     },
     {
       "name": "Materials Research Society of India (MRSI)",
@@ -95,37 +137,57 @@
     {
       "journal": "Journal of Applied Sciences, Engineering and Technology",
       "role": "Associate Editor",
-      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/JASET.jpg"
+      "logo": "/images/logos/JASET.jpg"
     },
     {
       "journal": "Journal of Plastics & Polymer Technology",
       "role": "Editorial Board Member",
-      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/PAPT.jpg"
+      "logo": "/images/logos/PAPT.jpg"
     },
     {
       "journal": "Journal of Research Updates in Polymer Science",
       "role": "Editorial Board Member",
-      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/JRUPS.jpg"
+      "logo": "/images/logos/JRUPS.jpg"
     },
     {
       "journal": "The Open Energy & Fuel Journal",
       "role": "Editorial Board Member",
-      "logo": "https://aktenergy.in/wp-content/uploads/2022/07/TOEFJ.webp"
+      "logo": "/images/logos/TOEFJ.webp"
     }
   ],
   "mentorship": {
     "startupName": "Portable Power Technology Private Limited",
     "incubation": "IIT Patna (incubated in 2019)",
     "description": "Developed the 1st 'Made in India' Battery Management System (BMS) meeting DRDO military standards, and portable Lithium-Ion Battery (LIB) inverter variants.",
-    "brochureUrl": "https://aktenergy.in/wp-content/uploads/2022/07/PPTPL-Brochure.pdf",
+    "brochureUrl": "/images/logos/PPTPL-Brochure.pdf",
     "consultancies": [
-      { "client": "Future Hi-Tech Batteries Limited, Chandigarh", "title": "Technical collaboration Project for Evaluation of Lithium-ion Battery Materials for Product Development", "logo": "https://aktenergy.in/wp-content/uploads/2022/07/FHTBL.png" },
-      { "client": "NEI Corporation (USA) / United Nanotech Products (Kolkata)", "title": "Performance Evaluation of Lithium-ion Battery Cathode", "logo": "https://aktenergy.in/wp-content/uploads/2022/07/NEI_UNTPL.png" }
+      {
+        "client": "Future Hi-Tech Batteries Limited, Chandigarh",
+        "title": "Technical collaboration Project for Evaluation of Lithium-ion Battery Materials for Product Development",
+        "logo": "/images/logos/FHTBL.png"
+      },
+      {
+        "client": "NEI Corporation (USA) / United Nanotech Products (Kolkata)",
+        "title": "Performance Evaluation of Lithium-ion Battery Cathode",
+        "logo": "/images/logos/NEI_UNTPL.png"
+      }
     ],
     "visits": [
-      { "company": "Future Hi-Tech Batteries Limited, Chandigarh", "collaborator": "IIT Patna", "logo": "https://aktenergy.in/wp-content/uploads/2022/07/FHTBL.png" },
-      { "company": "Himadri Group of Companies, Kolkata", "collaborator": "IIT Kharagpur", "logo": "https://aktenergy.in/wp-content/uploads/2022/07/Himadri-PhotoRoom.png" },
-      { "company": "Amara Raja Batteries Limited, Tirupati", "collaborator": "IIT Kharagpur", "logo": "https://aktenergy.in/wp-content/uploads/2022/07/AMARA-RAJA.png" }
+      {
+        "company": "Future Hi-Tech Batteries Limited, Chandigarh",
+        "collaborator": "IIT Patna",
+        "logo": "/images/logos/FHTBL.png"
+      },
+      {
+        "company": "Himadri Group of Companies, Kolkata",
+        "collaborator": "IIT Kharagpur",
+        "logo": "/images/logos/Himadri-PhotoRoom.png"
+      },
+      {
+        "company": "Amara Raja Batteries Limited, Tirupati",
+        "collaborator": "IIT Kharagpur",
+        "logo": "/images/logos/AMARA-RAJA.png"
+      }
     ]
   }
 }

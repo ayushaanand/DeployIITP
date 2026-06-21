@@ -24,81 +24,34 @@ export const Research = () => {
           </Text>
         </div>
 
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
-
-          {/* Left: Research themes */}
-          <div>
-            <div className="mb-6 flex items-center gap-3">
-              <h3 className="text-xl font-bold tracking-tight text-brand">Research Themes</h3>
-              <div className="flex-1 border-t border-brand/10" />
-            </div>
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {profileData.researchAreas.map((area) => {
-                const Icon = iconMap[area.icon as string] ?? Atom;
-                return (
-                  <Card key={area.title} className="flex flex-col gap-2 p-4 shadow-card transition-all duration-300 hover:shadow-card-hover hover:border-action/40">
-                    <div className="flex items-center gap-3">
-                      <div className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-action/15">
-                        <Icon className="size-4 text-action" />
-                      </div>
-                      <p className="text-sm font-bold leading-snug text-brand">{area.title}</p>
-                    </div>
-                    <p className="text-xs leading-relaxed text-brand/55">{area.description}</p>
-                  </Card>
-                );
-              })}
-            </div>
+        <div className="mx-auto max-w-5xl">
+          <div className="mb-8 flex items-center gap-3">
+            <h3 className="text-2xl font-bold tracking-tight text-brand">Research Themes</h3>
+            <div className="flex-1 border-t border-brand/10" />
           </div>
-
-          {/* Right: Lab equipment */}
-          <div>
-            <div className="mb-6 flex items-center gap-3">
-              <h3 className="text-xl font-bold tracking-tight text-brand">Laboratory Equipment</h3>
-              <div className="flex-1 border-t border-brand/10" />
-            </div>
-            <div className="space-y-3">
-              {researchData.equipment.map((item, idx) => {
-                let statusColor = "text-green-500";
-                let statusBg = "text-green-600";
-                let StatusIcon = CheckCircle2;
-                
-                if (item.status === "Under Maintenance") {
-                  statusColor = "text-amber-500";
-                  statusBg = "text-amber-600";
-                  StatusIcon = Wrench;
-                } else if (item.status === "Calibration Required") {
-                  statusColor = "text-blue-500";
-                  statusBg = "text-blue-600";
-                  StatusIcon = AlertCircle;
-                } else if (item.status === "Upgrade in Progress") {
-                  statusColor = "text-purple-500";
-                  statusBg = "text-purple-600";
-                  StatusIcon = RefreshCw;
-                }
-
-                return (
-                  <div key={idx} className="flex items-center justify-between rounded-card border border-brand/10 bg-surface/80 px-5 py-4 shadow-card">
-                    <div>
-                      <p className="text-sm font-semibold text-brand">{item.name}</p>
-                      <p className="text-xs text-brand/50">{item.lab}</p>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {profileData.researchAreas.map((area) => {
+              const Icon = iconMap[area.icon as string] ?? Atom;
+              return (
+                <Card key={area.title} className="flex flex-col gap-2 p-5 shadow-card transition-all duration-300 hover:shadow-card-hover hover:border-action/40">
+                  <div className="mb-2 flex items-center gap-3">
+                    <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-action/15">
+                      <Icon className="size-5 text-action" />
                     </div>
-                    <div className="flex shrink-0 items-center gap-1.5">
-                      <StatusIcon className={`size-3.5 ${statusColor}`} />
-                      <span className={`text-xs font-medium ${statusBg}`}>{item.status}</span>
-                    </div>
+                    <p className="text-sm font-bold leading-snug text-brand">{area.title}</p>
                   </div>
-                );
-              })}
-            </div>
-
-            {/* Funding note */}
-            <div className="mt-6 rounded-card border border-action/20 bg-action/5 p-4">
-              <p className="text-xs leading-relaxed text-brand/60">
-                <span className="font-semibold text-brand">Funding:</span> Research supported by DST-SERB, MNRE, and DST-CSRI grants from the Govt. of India. Facilities are available to collaborating research groups.
-              </p>
-            </div>
+                  <p className="text-xs leading-relaxed text-brand/60">{area.description}</p>
+                </Card>
+              );
+            })}
           </div>
 
+          {/* Funding note moved below themes */}
+          <div className="mt-12 rounded-card border border-action/20 bg-action/5 p-5 text-center">
+            <p className="text-sm leading-relaxed text-brand/70">
+              <span className="font-semibold text-brand">Funding:</span> Research supported by DST-SERB, MNRE, and DST-CSRI grants from the Govt. of India.
+            </p>
+          </div>
         </div>
       </div>
     </Section>
